@@ -1,0 +1,123 @@
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  min-height:100vh;
+  background:linear-gradient(135deg,#667eea,#764ba2);
+  font-family:'Segoe UI',sans-serif;
+}
+
+
+.container{
+
+width:450px;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 15px 35px rgba(0,0,0,0.3);
+
+}
+
+
+h1{
+text-align:center;
+color:#4b2aad;
+}
+
+
+form{
+
+display:flex;
+flex-direction:column;
+
+}
+
+
+input,select,textarea{
+
+padding:12px;
+margin:10px 0;
+border-radius:10px;
+border:1px solid #ccc;
+font-size:15px;
+outline:none;
+
+}
+
+
+input:focus,
+select:focus,
+textarea:focus{
+
+border-color:#667eea;
+box-shadow:0 0 8px #667eea;
+
+}
+
+
+
+textarea{
+
+height:100px;
+resize:none;
+
+}
+
+
+button{
+
+margin-top:10px;
+padding:13px;
+border:none;
+border-radius:10px;
+background:linear-gradient(90deg,#667eea,#764ba2);
+color:white;
+font-size:17px;
+cursor:pointer;
+
+}
+
+
+button:hover{
+
+transform:scale(1.03);
+
+}
+
+
+
+.preview{
+
+margin-top:25px;
+background:#f5f7ff;
+padding:20px;
+border-radius:15px;
+border-left:6px solid #667eea;
+
+}
+
+
+.preview h2{
+
+color:#667eea;
+
+}
+
+
+.preview p{
+
+font-size:16px;
+color:#333;
+
+}
+
+
+.card-title{
+
+text-align:center;
+color:#777;
+
+}
